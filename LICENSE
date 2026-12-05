@@ -1,0 +1,27 @@
+# SPDX 许可证标识声明
+
+本仓库采用双许可证，按文件类型划分。以下 SPDX 标识符为机器可读声明。
+
+## 文档与方法论文本
+
+适用范围：README.md、methodology/01-parallel-audit-protocol.md、
+methodology/02-manual-review-standard.md、methodology/04-manual-five-seats.md、
+case-study/README.md、case-study/defect-taxonomy-examples.md、本文件。
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+名称：Creative Commons Attribution-ShareAlike 4.0 International
+完整法律文本：https://creativecommons.org/licenses/by-sa/4.0/legalcode
+本地副本：LICENSE-methodology.md
+
+## 可执行代码与 Prompt 片段
+
+适用范围：methodology/03-agent-agnostic-prompt.md 中可直接复制执行的 Prompt 代码块，
+以及后续新增的脚本文件。
+
+SPDX-License-Identifier: MIT
+完整文本：LICENSE-code
+
+## 说明
+
+同一文件内若同时包含方法论说明与可执行 Prompt，方法论文字按 CC BY-SA 4.0，
+Prompt 代码块按 MIT。引用或再发布时请保留对应文件的 SPDX 标识符与许可证文本。
